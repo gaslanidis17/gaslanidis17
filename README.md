@@ -1,46 +1,24 @@
-# Hi, I'm Georgios 👋
+# Georgios Aslanidis
 
-I'm an AI-native Operations Specialist with experience managing marketplace performance across nine countries.
+Operations & Automation, based in Thessaloniki, Greece.
 
-My work sits at the intersection of:
+Three years at Wolt, from courier support to running supply and strategy across eight countries, and building the tools that made it work better: a multi-tenant portal for fleet partners, Jira, Make and Slack automations, and an MCP connector that let AI models query our operational data.
 
-- Marketplace operations
-- AI-assisted development
-- Analytics and business intelligence
-- Workflow automation
-- Process design
-- Cross-functional execution
+Everything here is a public rebuild on synthetic data. No employer code or data.
 
-I use Claude, Claude Code, Cursor, SQL, JavaScript, Apps Script, HTML, Looker, and other tools to turn operational problems into practical and scalable solutions.
+## Projects
 
-## What I build
+| Project | What it is | Built with |
+|---|---|---|
+| [automated-operations-portal](https://github.com/gaslanidis17/automated-operations-portal) | Multi-tenant portal where each fleet partner logs in and sees only its own courier cases. Hashed access codes, server-side tenant filtering, audit log. [Live demo](https://script.google.com/macros/s/AKfycbwSK9PBaw3DLnOlor96ypVvqmmHzVU_HGvUqyQGWZerXgIjTzcNsvBUtsu5YAnM0VEsIQ/exec) | Apps Script, JavaScript, Sheets |
+| [fleet-budget-tracker-invoice-manager](https://github.com/gaslanidis17/fleet-budget-tracker-invoice-manager) | Sustainability KPI dashboard with fleet targets, budget tracking and an invoice workflow. [Live demo](https://script.google.com/macros/s/AKfycbxmWk_dUmkK7xe9WsJWvMlKRuxlU8fqBxqZoiiCNasnCw4KR2Exg7Snc7mZXXn1bTcZVQ/exec) | Apps Script, JavaScript |
 
-- Internal operational tools and web applications
-- Automated reporting and documentation workflows
-- Multi-market KPI and SLA monitoring systems
-- Stakeholder self-service platforms
-- AI-assisted operational processes
+## What I work with
 
-## Current focus
+Google Apps Script, JavaScript, SQL, Looker, REST APIs, Make, Jira, MCP, Cursor and Claude. Learning Python through Harvard's CS50P.
 
-I'm currently building public, independent portfolio projects using synthetic data to demonstrate practical applications of AI and automation in marketplace operations.
+## Looking for
 
-## Featured projects
+Hands-on roles in operations, automation and AI integrations. Thessaloniki or remote.
 
-Projects coming soon:
-
-- Marketplace Health Copilot
-- Automated Stakeholder Portal
-- Multi-Market KPI Dashboard
-- Operations Prompt Library
-
-## Background
-
-- Operations Specialist, Courier Strategy & Innovation
-- Marketplace performance ownership across nine countries
-- BSc in Electrical & Computer Engineering
-- Based in Thessaloniki, Greece
-
-## Connect with me
-
-- [LinkedIn](https://www.linkedin.com/in/georgios-aslanidis)
+[LinkedIn](https://www.linkedin.com/in/georgios-aslanidis)
